@@ -1,0 +1,43 @@
+# Python / Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+
+# Machine Learning Models & Heavy Weights (تجاهل كافة النماذج والأوزان)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+.cache/
+models/downloads/
+spacy_models/
+
+# Uploaded Files & Temporary Resumes
+uploads/
+*.pdf
+*.docx
+
+# Environment Variables & Sensitive Credentials (البيانات الحساسة)
+.env
+.env.*
+.secrets
+*.key
+*.pem
+
+# Database Files
+*.db
+*.sqlite3
+
+# OS & IDE Settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
